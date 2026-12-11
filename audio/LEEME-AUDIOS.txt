@@ -1,0 +1,31 @@
+AUDIOS LOCALES — CUMPLE DE EUGE
+==============================
+
+Se incluyen las trece grabaciones provistas para esta experiencia.
+Los archivos se conservan tal como fueron entregados, sin procesar la voz.
+La web reproduce estos MP3 directamente, sin síntesis de voz.
+Para reemplazar una grabación, conservá su nombre exacto:
+
+audio_01_bienvenida.mp3        Check-in / bienvenida.
+audio_02_camarin_inicio.mp3    Instrucciones del camarín.
+audio_03_camarin_ok.mp3        Camarín completo; primer dígito: 1.
+audio_04_trivia_inicio.mp3     Instrucciones de identidad y cultura pop.
+audio_05_trivia_ok.mp3         Trivia correcta; segundo dígito: 4.
+audio_06_pistas_inicio.mp3     Instrucciones de las seis pistas.
+audio_07_pistas_error.mp3      Respuesta incorrecta al regalo.
+audio_08_pistas_ok.mp3         Cartera; últimos dígitos: 1 y 2.
+audio_09_candado.mp3           Entrada a la bóveda.
+audio_10_final.mp3            Feliz cumpleaños y mensaje final.
+audio_11_trivia_error_a.mp3    Respuesta Disciplina: error de la trivia.
+audio_12_trivia_error_b.mp3    Respuesta Perfecta: error de la trivia.
+audio_13_candado_error.mp3     Código incorrecto en la bóveda.
+
+El mensaje final previsto en el guion es:
+“Feliz cumpleaños, Euge. Misión cumplida. Tu pase VIP está activo y tu regalo
+oficial ya está listo. Ahora levantá la vista y pedile tu caja al amor de tu vida
+(Nahuel). Y una pista extra, solo para vos: cuando abras la cartera, revisá el
+bolsillo de adentro. Feliz vuelta al sol.”
+
+La experiencia usa un solo reproductor de audio. Antes de comenzar otra
+narración detiene la anterior. Si un navegador impide la reproducción
+automática, el control Repetir permite iniciarla con un toque.

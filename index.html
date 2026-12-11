@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FAF6F0">
+  <meta name="description" content="Un pase único, tres pruebas y una sorpresa. La edición especial del cumple de Euge, 14.12.">
+  <title>CUMPLE DE EUGE // 14.12</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="svg-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="spark" viewBox="0 0 40 40"><path d="M20 0c2.4 13.7 6.3 17.6 20 20-13.7 2.4-17.6 6.3-20 20C17.6 26.3 13.7 22.4 0 20 13.7 17.6 17.6 13.7 20 0Z" fill="currentColor"/></symbol>
+      <symbol id="sound" viewBox="0 0 24 24"><path d="m11 5-5 4H3v6h3l5 4V5Zm4 3a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="muted" viewBox="0 0 24 24"><path d="m11 5-5 4H3v6h3l5 4V5Zm5 4 6 6m0-6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="replay" viewBox="0 0 24 24"><path d="M4 9a8 8 0 1 1 0 6M4 4v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="lock" viewBox="0 0 64 72"><path class="lock-shackle" d="M17 29V18a15 15 0 0 1 30 0v11" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><rect x="8" y="29" width="48" height="37" rx="5" fill="currentColor"/><circle cx="32" cy="45" r="4" fill="#FAF6F0"/><path d="M32 46v9" stroke="#FAF6F0" stroke-width="3" stroke-linecap="round"/></symbol>
+      <symbol id="bag" viewBox="0 0 80 80"><path d="M23 28v-8a17 17 0 0 1 34 0v8" fill="none" stroke="currentColor" stroke-width="3"/><path d="M14 27h52l6 44H8Z" fill="#E87A90" stroke="currentColor" stroke-width="2"/><path d="M15 36h50M36 34v10h8V34" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+      <symbol id="straightener" viewBox="0 0 90 60"><path d="M12 42 68 9q7-4 11 3t-3 11L21 50Z" fill="#E87A90" stroke="#8B1E2B" stroke-width="2"/><path d="m15 42 55-5q9-1 9 7t-9 8l-54-2Z" fill="#FAF6F0" stroke="#8B1E2B" stroke-width="2"/><path d="m44 27 20-12m-21 29h23M14 46q-15 4-9 12" stroke="#8B1E2B" stroke-width="3" stroke-linecap="round"/></symbol>
+      <symbol id="sneakers" viewBox="0 0 90 65"><path d="m21 9 18 8 6 17 24 6q9 2 8 12H9V40l12-4Z" fill="#FAF6F0" stroke="#8B1E2B" stroke-width="2"/><path d="m29 18 9 5m-7 2 10 5m-6 3 10 4M9 46h67" fill="none" stroke="#8B1E2B" stroke-width="2"/><path d="m12 20 17 7 5 16 22 7q9 3 8 10H2V48l10-5Z" fill="#E87A90" stroke="#8B1E2B" stroke-width="2"/><path d="m18 32 10 5m-7 1 10 5M3 55h59" fill="none" stroke="#8B1E2B" stroke-width="2"/></symbol>
+      <symbol id="clothes" viewBox="0 0 80 80"><path d="m25 9-19 14 11 16 9-6-5 39h40l-6-39 9 6 11-16L55 9q-15 15-30 0Z" fill="#E87A90" stroke="#8B1E2B" stroke-width="2"/><path d="M26 18q14 12 28 0M32 36l-3 27m23-27 4 27" fill="none" stroke="#8B1E2B" stroke-width="1.5"/></symbol>
+    </defs>
+  </svg>
+  <div class="desktop-note" aria-hidden="true"><span>UN DÍA.<br>UNA SOLA<br><em>protagonista.</em></span><svg><use href="#spark"/></svg><p>THE BIRTHDAY ISSUE<br>14 DE DICIEMBRE</p></div>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Cumple de Euge, volver al inicio"><svg><use href="#spark"/></svg><span>EUGE<span class="brand-date"> / 14.12</span></span></a>
+      <div class="audio-controls" aria-label="Controles de audio">
+        <span id="audio-dot" class="audio-dot" aria-hidden="true"></span>
+        <button id="audio-toggle" class="icon-button" aria-label="Silenciar audio" aria-pressed="false"><svg><use href="#sound"/></svg></button>
+        <button id="audio-replay" class="icon-button" aria-label="Repetir audio de esta pantalla"><svg><use href="#replay"/></svg></button>
+      </div>
+    </header>
+    <div class="pass-progress" aria-label="Clave desbloqueada">
+      <div><span class="eyebrow">TU CLAVE VIP</span><span id="progress-label" class="progress-label">Todo empieza acá</span></div>
+      <div class="code-slots" id="progress-digits"><span aria-label="Primer dígito pendiente">_</span><span aria-label="Segundo dígito pendiente">_</span><span aria-label="Tercer dígito pendiente">_</span><span aria-label="Cuarto dígito pendiente">_</span></div>
+    </div>
+    <main id="main-content">
+      <section class="screen welcome-screen" id="welcome" aria-labelledby="welcome-title">
+        <div class="edition-line"><span>THE BIRTHDAY ISSUE</span><span>VOL. 14 / 12</span></div>
+        <div class="vip-ticket">
+          <div class="ticket-top"><span><i></i> ALL ACCESS</span><span>VIP PASS • 14.12</span></div>
+          <div class="ticket-hero">
+            <span class="hero-small">ESTÁS EN LA LISTA.</span>
+            <h1 id="welcome-title" tabindex="-1">CUMPLE<br><span class="title-de">de</span> <em>EUGE</em></h1>
+            <svg class="hero-spark spark-a"><use href="#spark"/></svg><svg class="hero-spark spark-b"><use href="#spark"/></svg>
+            <div class="hero-date" aria-label="14 de diciembre">14<span>.</span>12</div>
+            <div class="edition-pill">EDICIÓN ESPECIAL • PIEZA ÚNICA</div>
+          </div>
+          <div class="ticket-tear"><span></span><svg><use href="#spark"/></svg><span></span></div>
+          <div class="ticket-bottom">
+            <div class="ticket-caption"><p>Un pase. Tres pruebas.<br><strong>Una sorpresa muy tuya.</strong></p><div class="mini-seal" aria-hidden="true">SOLO<br><em>para vos</em></div></div>
+            <p class="welcome-description" id="welcome-description">Tu backstage de cumpleaños está listo.<br>Entrá, activá el audio y dejate sorprender.</p>
+            <button class="button primary full" id="check-in">INGRESAR AL BACKSTAGE <svg><use href="#spark"/></svg></button>
+            <button class="button primary full" id="start-trials" hidden>EMPEZAR PRUEBAS <svg><use href="#spark"/></svg></button>
+            <p class="micro-note" id="welcome-note">CON AUDIO, LA EXPERIENCIA ES MEJOR</p>
+          </div>
+        </div>
+        <div class="welcome-footer"><span>INVITADA DE HONOR: EUGENIA</span><span class="barcode" aria-hidden="true"></span></div>
+      </section>
+
+      <section class="screen" id="room" hidden aria-labelledby="room-title">
+        <div class="section-kicker"><span>PRUEBA 01 / 03</span><span class="tag">BACKSTAGE</span></div>
+        <h2 id="room-title" tabindex="-1">Orden en<br>el <em>camarín.</em><svg class="heading-spark"><use href="#spark"/></svg></h2>
+        <p class="intro">Antes de salir a brillar, un poquito de orden. Cada cosa tiene su lugar.</p>
+        <div class="room-instructions"><span class="tiny-icon">✦</span><p>Arrastrá cada objeto a su lugar, o <strong>tocá el objeto y después su destino</strong>. La cama se tiende con dos toques.</p></div>
+        <div class="room-scene" id="room-scene" aria-label="Camarín interactivo">
+          <svg class="room-art" viewBox="0 0 400 390" role="img" aria-label="Un camarín con perchero, tocador, cama y zapatero">
+            <defs><pattern id="wallpaper" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0v26" stroke="#8B1E2B" stroke-opacity=".07" fill="none"/></pattern></defs>
+            <rect width="400" height="390" fill="#F6EDE5"/><rect width="400" height="280" fill="url(#wallpaper)"/>
+            <path d="M0 279h400M0 284h400M0 345l400-35M100 390l300-40M240 390l160-15" stroke="#8B1E2B" stroke-opacity=".16" fill="none"/>
+            <g stroke="#8B1E2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M33 216V54h105v162m-112 0h17m86 0h18M33 65h105" fill="none"/>
+              <path d="M79 72q0-10 6-9t0 15l-27 22h53L85 78" fill="#FAF6F0"/>
+              <g id="hung-clothes" visibility="hidden"><use href="#clothes" x="50" y="92" width="72" height="85"/></g>
+              <rect x="255" y="149" width="119" height="79" rx="2" fill="#FAF6F0"/>
+              <path d="M264 229v38m102-38v38m-111-79h119" fill="none"/>
+              <rect x="264" y="197" width="101" height="22" rx="2" fill="#E87A90"/><path d="M307 207h15"/>
+              <path d="M267 146V83a47 47 0 0 1 94 0v63Z" fill="#E7DDD4"/>
+              <path d="M275 139V84a39 39 0 0 1 78 0v55Z" fill="#FFFDFC"/>
+              <path d="m292 74 32-18m-30 27 45-26" stroke="#E87A90" stroke-width="4"/>
+              <path d="M263 145h102"/><path d="M272 138v-13h10v13" fill="#E87A90"/>
+              <rect x="345" y="125" width="9" height="20" fill="#8B1E2B"/><path d="M348 124v-8h4v8"/>
+              <path d="M156 251v-61q22-14 45 0v61m-47-27h51v16h-51Zm3 17-5 33m49-33 6 33" fill="#E8D4C8"/>
+              <path d="M274 284h99v81h-99Zm0 39h99m-92 42v9m84-9v9" fill="#FAF6F0"/>
+              <path d="M288 302h70m-70 40h70" stroke-opacity=".25"/>
+              <g id="stored-shoes" visibility="hidden"><use href="#sneakers" x="283" y="281" width="79" height="52"/></g>
+              <path d="M24 326V246q0-14 14-14h152q12 0 12 14v80M24 335v24m178-24v24" fill="#E8D4C8"/>
+              <path d="M24 267h178v76H24Z" fill="#FAF6F0"/>
+              <rect x="34" y="245" width="68" height="34" rx="8" fill="white"/><rect x="112" y="245" width="78" height="34" rx="8" fill="white"/>
+              <g id="messy-bed"><path d="m28 285 39-5 39 14 35-15 56 11 12 55-49-10-47 13-42-12-47 9Z" fill="#E87A90"/><path d="m59 289 15 38m31-32 13 39m38-47-5 39" fill="none" stroke-opacity=".35"/></g>
+              <g id="neat-bed" visibility="hidden"><path d="M24 281h178v63H24Z" fill="#E87A90"/><path d="M24 281h178v17H24Z" fill="#F4BCC6"/><path d="M33 308h160m-160 7h160" fill="none" stroke-opacity=".24"/></g>
+              <g id="stored-straightener" visibility="hidden"><path d="m296 208 32-4m-32 4h32" stroke-width="3"/></g>
+              <circle cx="207" cy="72" r="21" fill="#FAF6F0"/><path d="M207 59v14l9 5" fill="none"/>
+            </g>
+            <text x="200" y="379" text-anchor="middle" fill="#8B1E2B" font-size="9" font-family="sans-serif" letter-spacing="2">EL BACKSTAGE DE EUGE</text>
+          </svg>
+          <button class="drop-zone rack-zone" data-target="clothes" aria-label="Perchero: guardar la ropa"><span>PERCHERO</span></button>
+          <button class="drop-zone drawer-zone" data-target="straightener" aria-label="Cajón del tocador: guardar la planchita"><span>CAJÓN</span></button>
+          <button class="drop-zone shelf-zone" data-target="sneakers" aria-label="Zapatero: guardar las zapatillas"><span>ZAPATERO</span></button>
+          <button id="bed" class="bed-zone" aria-label="Tender la cama, primer toque de dos"><span id="bed-label">CAMA · 0/2 TOQUES</span></button>
+          <button class="room-object object-clothes" data-item="clothes" aria-label="Seleccionar ropa, destino: perchero" aria-pressed="false"><svg><use href="#clothes"/></svg><span>ROPA</span></button>
+          <button class="room-object object-straightener" data-item="straightener" aria-label="Seleccionar planchita, destino: cajón del tocador" aria-pressed="false"><svg><use href="#straightener"/></svg><span>PLANCHITA</span></button>
+          <button class="room-object object-sneakers" data-item="sneakers" aria-label="Seleccionar zapatillas, destino: zapatero" aria-pressed="false"><svg><use href="#sneakers"/></svg><span>ZAPATILLAS</span></button>
+          <div id="bed-sparks" aria-hidden="true"></div>
+        </div>
+        <p class="scene-feedback" id="room-feedback" role="status">Elegí por dónde empezar. Acá mandás vos.</p>
+        <div class="task-list" aria-label="Tareas del camarín"><span data-task="straightener">Planchita</span><span data-task="sneakers">Zapatillas</span><span data-task="clothes">Ropa</span><span data-task="bed">Cama</span></div>
+        <div class="success-card" id="room-success" hidden role="status"><span class="success-icon">✦</span><div><strong>¡Primer sello desbloqueado!</strong><p>Dígito obtenido: <b>1</b></p></div><span class="earned-stamp">01<br>OK</span></div>
+        <button class="button primary full next-button" id="room-next" hidden>SIGUIENTE PRUEBA <svg><use href="#spark"/></svg></button>
+        <p class="page-footnote">UN POCO DE ORDEN. MUCHO ESTILO.</p>
+      </section>
+
+      <section class="screen" id="trivia" hidden aria-labelledby="trivia-title">
+        <div class="section-kicker"><span>PRUEBA 02 / 03</span><span class="tag">PRESS CHECK</span></div>
+        <h2 id="trivia-title" tabindex="-1">Identidad &<br><em>cultura pop.</em></h2>
+        <div class="press-card">
+          <div class="press-heading"><span>CONTROL DE IDENTIDAD</span><svg><use href="#spark"/></svg></div>
+          <div class="quote-mark" aria-hidden="true">“</div>
+          <h3>Para confirmar que no sos una impostora: ¿Cuál es el himno oficial para arrancar tu nuevo año con toda la actitud?</h3>
+          <p class="press-note">DECLARACIONES EXCLUSIVAS DE LA CUMPLEAÑERA</p>
+        </div>
+        <div class="trivia-options" aria-label="Opciones de la trivia">
+          <button class="option-button" data-answer="a"><span class="option-letter">A</span><span><strong>Disciplina</strong><small>Lali</small></span><span class="option-dot" aria-hidden="true"></span></button>
+          <button class="option-button" data-answer="b"><span class="option-letter">B</span><span><strong>Perfecta</strong><small>Miranda!</small></span><span class="option-dot" aria-hidden="true"></span></button>
+          <button class="option-button" data-answer="c"><span class="option-letter">C</span><span><strong>Todos los anteriores</strong><small>(y que nadie opine)</small></span><span class="option-dot" aria-hidden="true"></span></button>
+        </div>
+        <p id="trivia-feedback" class="feedback" role="status"></p>
+        <div class="success-card" id="trivia-success" hidden role="status"><span class="success-icon">✦</span><div><strong>Licencia en tener razón verificada.</strong><p>Dígito obtenido: <b>4</b></p></div><span class="earned-stamp">02<br>OK</span></div>
+        <button class="button primary full next-button" id="trivia-next" hidden>SIGUIENTE PRUEBA <svg><use href="#spark"/></svg></button>
+        <p class="page-footnote">TU DÍA. TU PLAYLIST. TUS REGLAS.</p>
+      </section>
+
+      <section class="screen" id="clues" hidden aria-labelledby="clues-title">
+        <div class="section-kicker"><span>PRUEBA 03 / 03</span><span class="tag">TOP SECRET</span></div>
+        <h2 id="clues-title" tabindex="-1">3 verdades.<br><em>3 trampas.</em><svg class="heading-spark"><use href="#spark"/></svg></h2>
+        <p class="intro">Adentro de la caja hay <strong>UN solo regalo principal.</strong> Abajo tenés 6 pistas: 3 son verdaderas y 3 son totalmente falsas para despistarte. Cruzá los datos y elegí qué hay en la caja.</p>
+        <div class="clue-guide"><span>TOCÁ PARA MARCAR:</span><span class="truth-key">✓ Verdadera</span><span class="trap-key">× Trampa</span><span>↻ Sin marcar</span></div>
+        <div class="clue-grid" id="clue-grid">
+          <button class="clue-card" data-clue="0" aria-label="Pista 1, sin marcar: Siempre salgo con vos a la calle, pero nunca me canso de caminar."><span class="clue-meta">PISTA 01 <span class="clue-state">↗</span></span><span class="clue-text">Siempre salgo con vos a la calle, pero nunca me canso de caminar.</span><span class="clue-status">SIN MARCAR</span></button>
+          <button class="clue-card" data-clue="1" aria-label="Pista 2, sin marcar: Vengo en tonos distintos y me aplicás antes de salir a brillar."><span class="clue-meta">PISTA 02 <span class="clue-state">↗</span></span><span class="clue-text">Vengo en tonos distintos y me aplicás antes de salir a brillar.</span><span class="clue-status">SIN MARCAR</span></button>
+          <button class="clue-card" data-clue="2" aria-label="Pista 3, sin marcar: Guardo tus secretos, tu celu, los chocolates y la SUBE."><span class="clue-meta">PISTA 03 <span class="clue-state">↗</span></span><span class="clue-text">Guardo tus secretos, tu celu, los chocolates y la SUBE.</span><span class="clue-status">SIN MARCAR</span></button>
+          <button class="clue-card" data-clue="3" aria-label="Pista 4, sin marcar: Traigo un espejito incluido por si necesitás retocarte en el baño."><span class="clue-meta">PISTA 04 <span class="clue-state">↗</span></span><span class="clue-text">Traigo un espejito incluido por si necesitás retocarte en el baño.</span><span class="clue-status">SIN MARCAR</span></button>
+          <button class="clue-card" data-clue="4" aria-label="Pista 5, sin marcar: Me llevo bárbaro con tus brochas y tus labiales."><span class="clue-meta">PISTA 05 <span class="clue-state">↗</span></span><span class="clue-text">Me llevo bárbaro con tus brochas y tus labiales.</span><span class="clue-status">SIN MARCAR</span></button>
+          <button class="clue-card" data-clue="5" aria-label="Pista 6, sin marcar: No tengo manos, pero me agarrás de la correa."><span class="clue-meta">PISTA 06 <span class="clue-state">↗</span></span><span class="clue-text">No tengo manos, pero me agarrás de la correa.</span><span class="clue-status">SIN MARCAR</span></button>
+        </div>
+        <div class="gift-heading"><h3>¿Qué hay en la caja?</h3><span>ELEGÍ TU SOSPECHOSO</span></div>
+        <div class="gift-grid" id="gift-options"><button data-gift="makeup">Un set de maquillaje</button><button data-gift="bag">Una cartera</button><button data-gift="perfume">Un perfume importado</button><button data-gift="chocolates">Una caja de bombones</button><button data-gift="book">Un libro de colección</button><button data-gift="headphones">Unos auriculares</button><button data-gift="creams">Un neceser con cremas</button><button data-gift="sunglasses">Un par de lentes de sol</button></div>
+        <p id="clues-feedback" class="feedback" role="status"></p>
+        <div class="success-card" id="clues-success" hidden role="status"><span class="success-icon">✦</span><div><strong>¡BINGO! Lo tuyo es la investigación.</strong><p>Últimos dígitos desbloqueados: <b>1 y 2</b></p></div></div>
+        <button class="button primary full next-button" id="clues-next" hidden>IR A LA BÓVEDA FINAL <svg><use href="#spark"/></svg></button>
+        <p class="page-footnote">NO TODO LO QUE BRILLA ES UNA PISTA.</p>
+      </section>
+
+      <section class="screen vault-screen" id="vault" hidden aria-labelledby="vault-title">
+        <div class="section-kicker"><span>EL ÚLTIMO PASO</span><span class="tag">SOLO PERSONAL VIP</span></div>
+        <div class="vault-card" id="vault-card"><div class="vault-head"><span>ACCESO RESTRINGIDO</span><span>14.12</span></div>
+          <svg class="vault-lock" id="vault-lock"><use href="#lock"/></svg>
+          <h2 id="vault-title" tabindex="-1">La <em>bóveda.</em></h2>
+          <p class="intro">Ingresá la clave de 4 dígitos que fuiste desbloqueando para abrir tu regalo.</p>
+          <div id="vault-display" class="vault-display" role="group" aria-label="Código ingresado: vacío"><span>_</span><span>_</span><span>_</span><span>_</span></div>
+          <p id="vault-feedback" class="vault-feedback" role="status">Tu pase tiene todas las respuestas.</p>
+          <div class="keypad" id="keypad" aria-label="Teclado de la bóveda"><button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button><button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button><button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button><span class="keypad-spark" aria-hidden="true">✦</span><button data-key="0">0</button><button data-key="delete" class="delete-key" aria-label="Borrar último dígito">⌫<small>BORRAR</small></button></div>
+          <div class="vault-bottom"><span class="barcode" aria-hidden="true"></span><span>UN REGALO. UNA CLAVE. VOS.</span></div>
+        </div><p class="page-footnote">LA MEJOR PARTE ESTÁ POR VENIR.</p>
+      </section>
+
+      <section class="screen final-screen" id="final" hidden aria-labelledby="final-title">
+        <div class="section-kicker"><span>MISIÓN CUMPLIDA</span><span class="tag">VIP PASS ACTIVO</span></div>
+        <div class="final-card"><svg class="final-spark"><use href="#spark"/></svg><span class="final-overline">HOY SE CELEBRA A LO GRANDE.</span>
+          <h2 id="final-title" tabindex="-1">¡Feliz<br>cumpleaños,<br><em>Euge!</em></h2>
+          <div class="approval-seal" aria-label="100% auténtico. Aprobado por la Dirección General de Novios"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="seal-circle" d="M100,100m-76,0a76,76 0 1,1 152,0a76,76 0 1,1 -152,0"/></defs><circle cx="100" cy="100" r="95" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="100" cy="100" r="64" fill="none" stroke="currentColor"/><text><textPath href="#seal-circle" textLength="476">100% AUTÉNTICO • APROBADO POR LA DIRECCIÓN GENERAL DE NOVIOS • </textPath></text></svg><span>CON<br><em>amor</em><svg><use href="#spark"/></svg></span></div>
+          <p class="final-message">Misión cumplida. Tu VIP PASS está activo y tu regalo oficial ya está listo. <strong>Ahora levantá la vista y pedile tu caja al amor de tu vida (Nahuel).</strong></p>
+          <div class="extra-hint"><svg><use href="#bag"/></svg><p><span>PISTA EXTRA, SOLO PARA VOS</span>Cuando abras la cartera, revisá el bolsillo de adentro...</p></div>
+          <div class="final-signature"><span>EDICIÓN IRREPETIBLE</span><strong>14.12</strong><span>HECHO PARA VOS</span></div>
+        </div>
+        <button class="button outline full" id="celebrate-again">OTRA LLUVIA DE ESTRELLITAS <svg><use href="#spark"/></svg></button>
+        <p class="page-footnote">FELIZ VUELTA AL SOL, PROTAGONISTA.</p>
+      </section>
+    </main>
+    <footer class="site-footer"><span id="stage-counter">01 / 05</span><span>CREADO CON AMOR & UN POCO DE MISTERIO</span><button id="reset-pass" aria-label="Reiniciar toda la experiencia">REINICIAR</button></footer>
+  </div>
+  <audio id="narration" preload="none" aria-hidden="true"></audio>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <p class="sr-only" id="audio-status" role="status"></p>
+  <dialog id="reset-dialog"><form method="dialog"><span class="eyebrow">OTRA VEZ AL BACKSTAGE</span><h2>¿Un nuevo <em>pase?</em></h2><p>Vas a volver al comienzo y borrar los sellos obtenidos en este dispositivo.</p><button class="button primary full" value="reset">SÍ, VOLVER A EMPEZAR</button><button class="button outline full" value="cancel">SEGUIR CON MI PASE</button></form></dialog>
+  <noscript><div class="noscript">Activá JavaScript en tu navegador para jugar y desbloquear tu regalo.</div></noscript>
+</body>
+</html>

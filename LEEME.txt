@@ -1,0 +1,56 @@
+CUMPLE DE EUGE // 14.12
+======================
+
+PARA ABRIRLA
+1. Si recibiste el ZIP, descomprimilo primero.
+2. Abrí index.html en un navegador moderno.
+3. Tocá INGRESAR AL BACKSTAGE para activar la narración.
+
+No necesita instalación, frameworks ni conexión a internet. Las tipografías,
+ilustraciones y los trece MP3 están incluidos en esta carpeta.
+Conservá index.html, styles.css, app.js, favicon.svg, audio/ y fonts/ juntos.
+
+PARA COMPARTIRLA POR UN ENLACE
+Subí el contenido completo de esta carpeta a un alojamiento web estático.
+El enlace debe abrir index.html y mantener las rutas relativas de los archivos.
+La vista previa local de desarrollo solo funciona en esta computadora.
+
+CÓMO SE JUEGA
+- Camarín: arrastrar con dedo/mouse, o tocar objeto y después destino.
+  La cama se tiende con dos toques; no hace falta que sean rápidos.
+- Trivia: elegir la respuesta correcta.
+- Pistas: cada toque alterna Sin marcar > Verdadera > Trampa > Sin marcar.
+  Las marcas son apuntes personales; la respuesta se elige debajo de las pistas.
+- Bóveda: teclado táctil o números del teclado físico. Borrar permite corregir.
+  Al ingresar los cuatro dígitos, la validación es automática.
+- Final: lluvia de estrellas y papel picado; puede repetirse.
+
+AUDIOS
+Los trece MP3 incluidos son las grabaciones entregadas para esta experiencia.
+Se reproducen directamente, sin síntesis de voz ni servicios externos.
+También están conectados los errores de la trivia y el código incorrecto.
+Podés reemplazar cualquier grabación conservando su nombre exacto.
+En audio/LEEME-AUDIOS.txt está el listado. Solo suena un audio a la vez.
+Los controles superiores permiten silenciar y repetir la narración actual.
+Al volver a una sesión guardada, tocá Repetir para reanudar el audio.
+
+PROGRESO
+Se guarda únicamente en este navegador/dispositivo con localStorage.
+REINICIAR abre una confirmación y permite empezar desde cero.
+El botón de la esquina superior izquierda vuelve a la bienvenida sin borrar sellos.
+
+PERSONALIZACIÓN
+- Textos y escena SVG: index.html.
+- Colores, tamaños y diseño adaptable: styles.css.
+- Comportamiento, validaciones y rutas de audio: app.js.
+- Clave de la sorpresa: 1412.
+- Mensaje final: “Ahora levantá la vista y pedile tu caja al amor de tu vida (Nahuel).”
+
+ACCESIBILIDAD
+Botones operables con teclado, alternativa al arrastre, mensajes de estado,
+foco visible, marcas de pistas con texto y símbolos, y respeto de la preferencia
+del sistema de reducir movimiento. La página puede desplazarse verticalmente.
+
+FUENTES
+DM Sans y Playfair Display, incluidas localmente con sus licencias OFL en fonts/.
+Diseño y vectores originales, construidos con HTML5, CSS3 y JavaScript vanilla.
